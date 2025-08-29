@@ -12,6 +12,9 @@ namespace ConsoleApp1
         {
             Console.WriteLine("Hola Mundo");
             Console.WriteLine("Soy Estudiante");
+            Console.WriteLine("y este es el curso de fundamentos de algoritmos");
+            Console.WriteLine("nrc 6414");
+
         }
     }
 }
